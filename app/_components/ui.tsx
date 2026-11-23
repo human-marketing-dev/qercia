@@ -95,5 +95,6 @@ export function SplitTitle({ text, className = "" }: { text: string; className?:
 export const h2 = "text-[34px] leading-[1.15] tracking-[-0.01em] md:text-[42px] md:leading-[1.23]";
 export const h3 = "text-xl leading-[1.25] tracking-[-0.01em] md:text-[22px]";
 
-// Contenedor interno de cada tarjeta: mismo ancho y márgenes que la referencia.
-export const inner = "mx-auto w-full max-w-[1230px] px-5 md:px-[65px] xl:px-0";
+// Contenedor de todo el sitio (header, secciones y footer): contenido de 1230px como máximo,
+// con 20px de margen en móvil, 105px en tablet y al menos 40px en escritorio.
+export const inner = "mx-auto w-full max-w-[1310px] px-5 md:px-[105px] xl:px-10";

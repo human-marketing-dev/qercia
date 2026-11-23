@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { nav } from "@/app/_lib/site";
-import { Arrow } from "@/app/_components/ui";
+import { Arrow, inner } from "@/app/_components/ui";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -26,7 +26,7 @@ export function Header() {
             : "bg-transparent text-background"
         }`}
       >
-        <div className="grid h-[72px] grid-cols-[1fr_auto_1fr] items-center px-5 md:h-24 md:px-[85px]">
+        <div className={`grid h-[72px] grid-cols-[1fr_auto_1fr] items-center md:h-24 ${inner}`}>
           <div className="flex items-center gap-7">
             <button
               type="button"
@@ -75,7 +75,7 @@ export function Header() {
         </div>
 
         {open && (
-          <nav id="menu-movil" aria-label="Menú móvil" className="h-[calc(100svh-72px)] px-5 pb-8 lg:hidden">
+          <nav id="menu-movil" aria-label="Menú móvil" className={`h-[calc(100svh-72px)] pb-8 md:h-[calc(100svh-96px)] lg:hidden ${inner}`}>
             <ul className="flex flex-col">
               {nav.map((item) => (
                 <li key={item.href}>

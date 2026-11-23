@@ -14,12 +14,12 @@ import {
   site,
   whatsappHref,
 } from "@/app/_lib/site";
-import fotoAlberca from "@/public/fotos/01_Qercia_Alberca.webp";
-import fotoTerraza from "@/public/fotos/03_Qercia_Terraza.webp";
+import fotoAndadorAlberca from "@/public/fotos/andador-alberca-qercia.webp";
+import fotoAreaSocial from "@/public/fotos/area-social-interior-qercia.webp";
+import fotoLobby from "@/public/fotos/lobby-recepcion-qercia.webp";
 import fotoExterior from "@/public/fotos/04_Qercia_Exterior.webp";
-import fotoCentroCulinario from "@/public/fotos/Qercia_CentroCulinario_interior.webp";
-import fotoAerea1 from "@/public/fotos/aerea-qercia-1.webp";
-import fotoAerea4 from "@/public/fotos/aerea-qercia-4.webp";
+import fotoOasis from "@/public/fotos/alberca-entre-arboles-qercia.webp";
+import fotoParques from "@/public/fotos/amenidades-entre-arboles-qercia.webp";
 
 const delay = (i: number) => ({ "--delay": `${i * 0.1}s` }) as React.CSSProperties;
 const section = "py-[100px] md:py-[140px]";
@@ -126,9 +126,9 @@ export function Concepto() {
       <div className={`mt-20 md:mt-28 ${wrap}`}>
         <div data-reveal="image">
           <Photo
-            src={fotoAerea1}
-            alt="Vista aérea de Qercia: calles entre áreas verdes con montañas alrededor en Camino al Diente"
-            position="50% 25%"
+            src={fotoOasis}
+            alt="Render de la alberca entre árboles, con camastros sobre una terraza de madera en Qercia"
+            position="50% 80%"
             sizes="(min-width: 1296px) 1200px, 100vw"
             className="aspect-[4/3] w-full md:aspect-[16/7]"
           />
@@ -184,10 +184,10 @@ export function Parques() {
       <div className={`grid gap-14 py-[100px] md:py-[140px] lg:grid-cols-12 lg:items-center lg:gap-12 ${wrap}`}>
         <div data-reveal="image" className="lg:col-span-6">
           <Photo
-            src={fotoAerea4}
-            alt="Vista aérea de Qercia con la sierra al fondo y el cielo despejado"
+            src={fotoParques}
+            alt="Render del edificio de amenidades de piedra entre árboles, con jardines, alberca y cancha en Qercia"
             sizes="(min-width: 1296px) 600px, (min-width: 1024px) 50vw, 100vw"
-            position="50% 30%"
+            position="30% 50%"
             className="aspect-[4/5] w-full"
           />
         </div>
@@ -220,8 +220,8 @@ export function Parques() {
 }
 
 const gallery = [
-  { src: fotoTerraza, alt: "Render de una terraza techada con camastros y vista a las montañas" },
-  { src: fotoCentroCulinario, alt: "Render del interior del centro culinario con mesas y barra" },
+  { src: fotoAreaSocial, alt: "Render de un área social interior con cocina, comedor y sala abierta a una terraza entre árboles" },
+  { src: fotoLobby, alt: "Render del lobby con recepción de mármol y el logo de Qercia en la pared" },
 ];
 
 export function Amenidades() {
@@ -243,8 +243,8 @@ export function Amenidades() {
           {/* En escritorio la foto se estira hasta el final de la columna derecha. */}
           <div className="lg:col-span-7" data-reveal="image">
             <Photo
-              src={fotoAlberca}
-              alt="Render de la alberca con camastros y vista a la sierra"
+              src={fotoAndadorAlberca}
+              alt="Render del andador de madera entre árboles, junto a la alberca y una cancha"
               sizes="(min-width: 1296px) 700px, (min-width: 1024px) 58vw, 100vw"
               className="aspect-[4/3] w-full lg:aspect-auto lg:h-full"
             />
@@ -356,7 +356,7 @@ export function Ubicacion() {
               src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&z=14&output=embed`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="block aspect-square w-full border-0 grayscale md:aspect-[4/3]"
+              className="block aspect-square w-full border-0 md:aspect-[4/3]"
             />
           </div>
         </div>

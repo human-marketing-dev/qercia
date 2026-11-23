@@ -1,6 +1,6 @@
 import { ContactForm } from "@/app/_components/contact-form";
 import { Header } from "@/app/_components/header";
-import { Eyebrow, h2 } from "@/app/_components/ui";
+import { Eyebrow, h2, inner } from "@/app/_components/ui";
 import {
   Amenidades,
   Concepto,
@@ -59,7 +59,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <Header />
-      <main className="md:px-10">
+      <main>
         <Hero />
         <KeyFacts />
         <Concepto />
@@ -70,7 +70,7 @@ export default function Home() {
         <Respaldo />
         <Preguntas />
         <section id="contacto" className="py-[90px] md:py-[100px]">
-          <div className="mx-auto grid w-full max-w-[1230px] gap-14 px-5 md:px-[65px] lg:grid-cols-12 lg:gap-10 xl:px-0">
+          <div className={`grid gap-14 lg:grid-cols-12 lg:gap-10 ${inner}`}>
             <div className="lg:col-span-5" data-reveal>
               <Eyebrow>Contacto</Eyebrow>
               <h2 className={`${h2} text-ink`}>Agenda tu visita a Qercia</h2>

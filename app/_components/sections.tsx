@@ -12,12 +12,12 @@ import {
   site,
   whatsappHref,
 } from "@/app/_lib/site";
-import fotoAlberca from "@/public/fotos/01_Qercia_Alberca.webp";
-import fotoTerraza from "@/public/fotos/03_Qercia_Terraza.webp";
+import fotoAndadorAlberca from "@/public/fotos/andador-alberca-qercia.webp";
+import fotoAreaSocial from "@/public/fotos/area-social-interior-qercia.webp";
+import fotoLobby from "@/public/fotos/lobby-recepcion-qercia.webp";
 import fotoExterior from "@/public/fotos/04_Qercia_Exterior.webp";
-import fotoCentroCulinario from "@/public/fotos/Qercia_CentroCulinario_interior.webp";
-import fotoCaminoAlDiente from "@/public/fotos/Render Camino al Diente.webp";
-import fotoAndador from "@/public/fotos/Render Paisajismo Calle Real de Catorce 4.webp";
+import fotoOasis from "@/public/fotos/alberca-entre-arboles-qercia.webp";
+import fotoParques from "@/public/fotos/amenidades-entre-arboles-qercia.webp";
 
 const delay = (i: number) => ({ "--delay": `${i * 0.08}s` }) as React.CSSProperties;
 
@@ -25,7 +25,7 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex h-[100svh] min-h-[620px] items-end overflow-hidden rounded-b-[20px] text-background md:h-[720px] md:min-h-0"
+      className="relative flex h-[100svh] min-h-[620px] items-end overflow-hidden text-background md:h-[720px] md:min-h-0"
     >
       <Photo
         src={fotoExterior}
@@ -70,16 +70,16 @@ export function Hero() {
 
 export function KeyFacts() {
   return (
-    <div className="pt-[70px] md:pt-[90px]">
-      <ul className={`grid grid-cols-2 border-y border-line md:grid-cols-5 ${inner} md:!px-0 xl:max-w-[1230px]`}>
+    <div className={`pt-[70px] md:pt-[90px] ${inner}`}>
+      <ul className="grid grid-cols-2 border-y border-line xl:grid-cols-5">
         {keyFacts.map((fact, i) => (
           <li
             key={fact.label}
             data-reveal
             style={delay(i)}
-            className={`border-line py-7 md:px-7 md:py-9 md:first:pl-0 ${i > 0 ? "md:border-l" : ""} ${
+            className={`border-line py-7 md:py-9 xl:px-7 xl:first:pl-0 ${i > 0 ? "xl:border-l" : ""} ${
               i % 2 === 1 ? "border-l pl-5" : ""
-            } ${i < 4 ? "border-b md:border-b-0" : ""} ${i === 4 ? "col-span-2 md:col-span-1" : ""}`}
+            } ${i < 4 ? "border-b xl:border-b-0" : ""} ${i === 4 ? "col-span-2 xl:col-span-1" : ""}`}
           >
             <span className="block text-[32px] font-medium leading-none tracking-[-0.03em] text-ink md:text-[40px]">
               {fact.value}
@@ -130,8 +130,9 @@ export function Concepto() {
 
         <div className="group mt-14 overflow-hidden rounded-[20px]" data-reveal>
           <Photo
-            src={fotoCaminoAlDiente}
-            alt="Render de una calle de Camino al Diente con árboles y jardineras a ambos lados"
+            src={fotoOasis}
+            alt="Render de la alberca entre árboles, con camastros sobre una terraza de madera en Qercia"
+            position="50% 80%"
             sizes="(min-width: 1360px) 1230px, 100vw"
             className="aspect-[4/3] w-full md:aspect-[16/7]"
           />
@@ -166,7 +167,7 @@ const parks = [
 
 export function Parques() {
   return (
-    <section id="parques" className="rounded-[20px] bg-ink py-[90px] text-background/75 md:py-[100px]">
+    <section id="parques" className="bg-ink py-[90px] text-background/75 md:py-[100px]">
       <div className={inner}>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="flex flex-col lg:col-span-5" data-reveal>
@@ -184,8 +185,8 @@ export function Parques() {
           </div>
           <div className="group overflow-hidden rounded-[20px] lg:col-span-7" data-reveal style={delay(1)}>
             <Photo
-              src={fotoAndador}
-              alt="Render de un andador arbolado junto a la calle del desarrollo"
+              src={fotoParques}
+              alt="Render del edificio de amenidades de piedra entre árboles, con jardines, alberca y cancha en Qercia"
               sizes="(min-width: 1024px) 58vw, 100vw"
               className="aspect-[4/3] w-full"
             />
@@ -215,8 +216,8 @@ export function Parques() {
 }
 
 const gallery = [
-  { src: fotoTerraza, alt: "Render de una terraza techada con camastros y vista a las montañas" },
-  { src: fotoCentroCulinario, alt: "Render del interior del centro culinario con mesas y barra" },
+  { src: fotoAreaSocial, alt: "Render de un área social interior con cocina, comedor y sala abierta a una terraza entre árboles" },
+  { src: fotoLobby, alt: "Render del lobby con recepción de mármol y el logo de Qercia en la pared" },
 ];
 
 export function Amenidades() {
@@ -237,8 +238,8 @@ export function Amenidades() {
         <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="group overflow-hidden rounded-[20px] lg:col-span-7" data-reveal>
             <Photo
-              src={fotoAlberca}
-              alt="Render de la alberca con camastros y vista a la sierra"
+              src={fotoAndadorAlberca}
+              alt="Render del andador de madera entre árboles, junto a la alberca y una cancha"
               sizes="(min-width: 1024px) 58vw, 100vw"
               className="aspect-[4/3] w-full"
             />
@@ -291,7 +292,7 @@ const serviceIcons: Record<string, React.ReactNode> = {
 
 export function Infraestructura() {
   return (
-    <section id="infraestructura" className="rounded-[20px] bg-ink py-[90px] text-background/75 md:py-[100px]">
+    <section id="infraestructura" className="bg-ink py-[90px] text-background/75 md:py-[100px]">
       <div className={inner}>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-10" data-reveal>
           <div className="lg:col-span-7">
@@ -382,7 +383,7 @@ export function Ubicacion() {
               src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&z=14&output=embed`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="block aspect-square w-full border-0 grayscale md:aspect-[4/3]"
+              className="block aspect-square w-full border-0 md:aspect-[4/3]"
             />
           </div>
         </div>
@@ -431,7 +432,7 @@ const credits = [
 
 export function Respaldo() {
   return (
-    <section id="respaldo" className="rounded-[20px] bg-beige py-[90px] md:py-[100px]">
+    <section id="respaldo" className="bg-beige py-[90px] md:py-[100px]">
       <div className={`grid gap-12 lg:grid-cols-12 lg:gap-10 ${inner}`}>
         <div className="lg:col-span-5" data-reveal>
           <Eyebrow>Respaldo</Eyebrow>
@@ -482,7 +483,7 @@ export function Preguntas() {
 
 export function Footer() {
   return (
-    <footer className="overflow-hidden rounded-t-[20px] bg-ink text-background/60 md:mx-10">
+    <footer className="overflow-hidden bg-ink text-background/60">
       <div className={`pt-[90px] md:pt-[100px] ${inner}`}>
         <div className="flex items-end justify-between gap-6">
           <a href="#contacto" className="group inline-flex items-center gap-4 text-[30px] font-medium leading-tight tracking-[-0.02em] text-background md:text-[42px]">
