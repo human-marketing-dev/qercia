@@ -1,3 +1,4 @@
+import { HeroVideo } from "@/app/_components/hero-video";
 import { Photo } from "@/app/_components/photo";
 import { Accordion, CountUp } from "@/app/alternativa/_components/motion";
 import { SplitTitle } from "@/app/_components/ui";
@@ -17,7 +18,6 @@ import {
 import fotoAndadorAlberca from "@/public/fotos/andador-alberca-qercia.webp";
 import fotoAreaSocial from "@/public/fotos/area-social-interior-qercia.webp";
 import fotoLobby from "@/public/fotos/lobby-recepcion-qercia.webp";
-import fotoExterior from "@/public/fotos/04_Qercia_Exterior.webp";
 import fotoOasis from "@/public/fotos/alberca-entre-arboles-qercia.webp";
 import fotoParques from "@/public/fotos/amenidades-entre-arboles-qercia.webp";
 
@@ -28,13 +28,7 @@ export function Hero() {
   return (
     <section id="inicio" className="relative flex h-[100svh] min-h-[640px] items-end overflow-hidden text-ivory">
       <div data-parallax="0.3" className="hero-zoom absolute inset-0">
-        <Photo
-          src={fotoExterior}
-          alt="Render de la casa club de Qercia iluminada de noche, rodeada de montañas"
-          sizes="100vw"
-          eager
-          className="absolute inset-0"
-        />
+        <HeroVideo />
       </div>
       {/* Velo para que el texto se lea sobre la foto. */}
       <div aria-hidden className="absolute inset-0 bg-midnight/35" />
